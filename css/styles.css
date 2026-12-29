@@ -1,0 +1,90 @@
+:root {
+    --bg: #f2f7f2;
+    --surface: #ffffff;
+    --text: #1d2b1d;
+    --accent: #2e7d32;
+    --border: #cfdccf;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.container__title {
+    margin: 0 0 24px;
+    font-size: 26px;
+}
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.panel__title {
+    margin: 0 0 14px;
+    font-size: 19px;
+}
+
+.form__label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.form__input {
+    width: 180px;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.btn {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1f5c22;
+}
+
+.result {
+    margin: 12px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Проблема доступности: низкий контраст текста подсказки */
+.hint {
+    margin-top: 16px;
+    font-size: 13px;
+    color: #b8c4b8; /* светло-серый на светлом фоне — плохой контраст */
+}
+
+.field-img {
+    display: block;
+    margin: 16px auto;
+    border-radius: 6px;
+}
